@@ -1,0 +1,10 @@
+.tmp/
+build/
+dist/
+spec/
+.pydeps/
+.pipcache/
+__pycache__/
+*.pyc
+selftest.txt
+exe_selftest.txt
